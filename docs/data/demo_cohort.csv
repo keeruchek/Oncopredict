@@ -1,0 +1,251 @@
+patient_id,age,cancer_subtype,hr_status,her2_status,metastatic_site,treatment_regimen,baseline_tumor_mm,day99_tumor_mm,pfs_time_days_from_day99,pfs_event,followup_days_from_day99,ecog_baseline,ecog_day99
+DEMO-0001,69,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,16.8,17.0,36,0,93,1,1
+DEMO-0002,54,HER2+,Negative,Positive,Liver,HER2-targeted therapy + chemotherapy,13.4,10.4,129,0,299,0,0
+DEMO-0003,74,HER2+,Negative,Positive,Lung,HER2-targeted therapy + chemotherapy,28.6,22.1,68,0,116,0,0
+DEMO-0004,63,HER2+,Negative,Positive,Multiple,HER2-targeted therapy,70.9,35.7,28,0,312,2,0
+DEMO-0005,55,HER2+,Negative,Positive,Liver,HER2-targeted therapy + chemotherapy,34.6,45.4,561,0,837,1,1
+DEMO-0006,74,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,42.1,42.3,235,1,235,1,1
+DEMO-0007,70,HER2+,Positive,Positive,Multiple,HER2-targeted therapy + chemotherapy,62.4,76.1,65,0,122,0,1
+DEMO-0008,39,Triple-negative,Negative,Negative,Liver,Chemotherapy,12.4,10.7,233,0,531,0,1
+DEMO-0009,56,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,74.5,56.7,25,0,271,0,0
+DEMO-0010,76,HR+/HER2-,Positive,Negative,Multiple,Endocrine therapy,25.8,34.0,461,1,461,1,1
+DEMO-0011,59,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,44.9,48.1,437,0,610,0,2
+DEMO-0012,61,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,68.7,63.1,25,1,25,1,1
+DEMO-0013,66,HER2+,Negative,Positive,Liver,HER2-targeted therapy + chemotherapy,79.4,53.6,1017,0,1301,1,0
+DEMO-0014,70,HER2+,Positive,Positive,Lung,HER2-targeted therapy,66.4,91.7,91,1,91,1,0
+DEMO-0015,58,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,83.3,31.1,249,0,514,2,1
+DEMO-0016,52,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,81.3,47.6,48,0,249,0,1
+DEMO-0017,39,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,47.0,78.7,315,0,521,1,1
+DEMO-0018,66,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,54.0,65.2,425,1,425,0,0
+DEMO-0019,54,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,79.1,58.0,270,0,492,2,1
+DEMO-0020,49,HER2+,Negative,Positive,Bone,HER2-targeted therapy,25.3,22.6,607,0,877,1,0
+DEMO-0021,53,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,67.9,58.4,215,0,316,1,2
+DEMO-0022,57,HER2+,Negative,Positive,Lung,HER2-targeted therapy + chemotherapy,53.1,38.2,93,0,293,1,0
+DEMO-0023,51,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,69.3,36.9,772,0,986,0,1
+DEMO-0024,67,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,77.1,31.5,957,1,957,1,3
+DEMO-0025,64,HER2+,Negative,Positive,Lung,HER2-targeted therapy + chemotherapy,62.7,81.5,217,0,394,2,2
+DEMO-0026,51,HER2+,Negative,Positive,Bone,HER2-targeted therapy + chemotherapy,13.3,16.7,437,0,634,0,2
+DEMO-0027,65,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,55.7,37.0,25,1,25,2,0
+DEMO-0028,44,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,26.0,20.0,159,0,361,0,1
+DEMO-0029,51,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,70.6,29.6,779,0,899,0,1
+DEMO-0030,69,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,64.3,29.9,71,0,319,2,0
+DEMO-0031,56,Triple-negative,Negative,Negative,Bone,Immunotherapy + chemotherapy,67.6,60.6,233,0,505,2,2
+DEMO-0032,66,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,50.7,45.1,175,1,175,2,1
+DEMO-0033,44,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,15.7,13.9,191,0,399,2,0
+DEMO-0034,59,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,50.3,66.0,202,0,379,1,1
+DEMO-0035,66,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,65.4,55.4,227,0,404,0,1
+DEMO-0036,73,HER2+,Negative,Positive,Bone,HER2-targeted therapy + chemotherapy,57.0,36.3,633,0,740,0,2
+DEMO-0037,38,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,12.5,8.5,25,0,134,3,0
+DEMO-0038,59,HER2+,Negative,Positive,Lung,HER2-targeted therapy,24.1,11.6,26,0,126,3,2
+DEMO-0039,75,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,26.1,27.5,282,0,315,1,2
+DEMO-0040,60,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,77.9,94.6,33,1,33,1,1
+DEMO-0041,59,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,55.3,24.8,980,0,1040,3,1
+DEMO-0042,56,Triple-negative,Negative,Negative,Liver,Chemotherapy,26.6,18.9,185,1,185,1,0
+DEMO-0043,58,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,34.3,20.6,25,0,127,1,2
+DEMO-0044,32,Triple-negative,Negative,Negative,Liver,Immunotherapy + chemotherapy,26.2,40.2,93,0,226,3,0
+DEMO-0045,63,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,13.2,18.2,354,1,354,2,1
+DEMO-0046,72,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,81.8,75.9,491,0,730,1,0
+DEMO-0047,68,Triple-negative,Negative,Negative,Bone,Chemotherapy,51.0,60.8,36,0,336,1,1
+DEMO-0048,62,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,12.5,15.1,25,0,103,0,2
+DEMO-0049,78,HER2+,Negative,Positive,Liver,HER2-targeted therapy + chemotherapy,30.4,29.6,61,0,230,1,0
+DEMO-0050,71,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,19.1,18.8,258,0,308,1,1
+DEMO-0051,65,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,62.5,28.3,47,0,242,3,1
+DEMO-0052,54,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,83.3,66.2,101,0,303,0,1
+DEMO-0053,62,HR+/HER2-,Positive,Negative,Multiple,Endocrine therapy,45.8,54.2,582,0,843,1,0
+DEMO-0054,78,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,76.3,95.9,254,0,517,0,0
+DEMO-0055,62,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,33.8,24.0,120,0,403,1,2
+DEMO-0056,43,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,74.3,113.1,89,0,122,0,1
+DEMO-0057,56,Triple-negative,Negative,Negative,Liver,Chemotherapy,75.1,62.3,61,1,61,1,1
+DEMO-0058,54,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,36.4,36.3,80,0,210,1,1
+DEMO-0059,73,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,61.4,74.9,100,0,287,2,1
+DEMO-0060,59,Triple-negative,Negative,Negative,Liver,Immunotherapy + chemotherapy,61.9,38.2,403,0,445,1,1
+DEMO-0061,49,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,80.7,102.2,212,0,382,1,2
+DEMO-0062,52,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,61.7,49.1,30,0,305,0,3
+DEMO-0063,56,Triple-negative,Negative,Negative,Lung,Chemotherapy,58.8,77.9,294,1,294,2,0
+DEMO-0064,75,Triple-negative,Negative,Negative,Bone,Chemotherapy,49.6,38.3,401,0,587,0,0
+DEMO-0065,61,Triple-negative,Negative,Negative,Multiple,Chemotherapy,64.4,59.4,494,1,494,1,1
+DEMO-0066,57,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,67.6,52.1,193,0,392,3,0
+DEMO-0067,71,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,22.4,10.6,203,0,287,1,1
+DEMO-0068,64,HER2+,Negative,Positive,Multiple,HER2-targeted therapy,82.1,63.0,333,0,447,1,2
+DEMO-0069,73,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,51.8,16.5,90,0,263,0,1
+DEMO-0070,65,HER2+,Positive,Positive,Multiple,HER2-targeted therapy + chemotherapy,40.7,29.3,78,0,219,2,1
+DEMO-0071,62,HER2+,Negative,Positive,Bone,HER2-targeted therapy + chemotherapy,62.6,50.6,123,0,221,1,1
+DEMO-0072,66,HER2+,Negative,Positive,Bone,HER2-targeted therapy + chemotherapy,57.1,38.1,143,0,193,0,2
+DEMO-0073,69,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,40.1,27.4,140,0,287,1,1
+DEMO-0074,52,HER2+,Negative,Positive,Bone,HER2-targeted therapy,41.8,43.0,253,0,327,2,1
+DEMO-0075,48,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,41.6,46.7,25,1,25,0,2
+DEMO-0076,54,HER2+,Positive,Positive,Lung,HER2-targeted therapy,73.2,50.4,281,0,524,0,1
+DEMO-0077,72,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,72.8,49.2,262,0,542,2,1
+DEMO-0078,75,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,47.5,46.5,415,0,475,0,2
+DEMO-0079,59,Triple-negative,Negative,Negative,Liver,Chemotherapy,40.1,32.4,224,0,432,2,1
+DEMO-0080,62,Triple-negative,Negative,Negative,Multiple,Chemotherapy,63.1,79.5,268,1,268,1,0
+DEMO-0081,64,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,57.1,76.2,352,0,636,1,1
+DEMO-0082,79,Triple-negative,Negative,Negative,Liver,Chemotherapy,69.4,73.5,425,1,425,0,2
+DEMO-0083,67,HER2+,Negative,Positive,Liver,HER2-targeted therapy,19.8,9.4,126,1,126,0,3
+DEMO-0084,78,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,46.5,50.5,188,0,405,0,0
+DEMO-0085,46,Triple-negative,Negative,Negative,Multiple,Immunotherapy + chemotherapy,54.3,34.2,152,0,315,2,1
+DEMO-0086,58,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,70.7,61.4,89,1,89,1,0
+DEMO-0087,49,Triple-negative,Negative,Negative,Multiple,Immunotherapy + chemotherapy,50.5,5.6,365,0,591,2,3
+DEMO-0088,62,HER2+,Negative,Positive,Bone,HER2-targeted therapy,40.1,39.0,492,0,554,0,1
+DEMO-0089,57,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,81.1,95.7,25,0,191,0,0
+DEMO-0090,41,Triple-negative,Negative,Negative,Lung,Immunotherapy + chemotherapy,52.0,38.2,109,1,109,0,2
+DEMO-0091,62,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,69.2,90.4,25,0,290,2,3
+DEMO-0092,71,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,44.2,32.0,25,0,296,1,1
+DEMO-0093,60,Triple-negative,Negative,Negative,Liver,Chemotherapy,52.4,51.2,35,1,35,1,0
+DEMO-0094,37,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,49.7,27.8,29,1,29,1,0
+DEMO-0095,52,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,48.9,42.4,135,0,259,0,2
+DEMO-0096,62,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,33.8,23.4,412,0,479,2,2
+DEMO-0097,50,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,46.8,34.2,59,0,350,0,1
+DEMO-0098,59,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,15.5,8.3,35,0,288,0,2
+DEMO-0099,64,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,47.4,52.9,99,1,99,2,0
+DEMO-0100,82,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,23.2,15.6,1550,0,1790,1,2
+DEMO-0101,73,Triple-negative,Negative,Negative,Bone,Immunotherapy + chemotherapy,21.0,14.4,858,1,858,0,0
+DEMO-0102,42,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,79.2,64.0,299,0,512,2,0
+DEMO-0103,69,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,55.4,45.8,1432,0,1607,1,1
+DEMO-0104,52,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,13.7,15.2,235,0,340,1,1
+DEMO-0105,66,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,77.8,113.0,25,0,209,0,0
+DEMO-0106,55,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,81.4,54.9,74,1,74,1,0
+DEMO-0107,59,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,77.5,77.7,420,0,478,1,0
+DEMO-0108,78,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,54.7,61.1,1001,1,1001,0,1
+DEMO-0109,61,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,42.6,66.0,472,0,608,1,0
+DEMO-0110,55,Triple-negative,Negative,Negative,Liver,Immunotherapy + chemotherapy,52.0,34.4,64,0,207,0,1
+DEMO-0111,48,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,45.5,66.3,48,0,145,1,2
+DEMO-0112,79,HER2+,Negative,Positive,Lung,HER2-targeted therapy,83.4,82.1,439,0,472,2,3
+DEMO-0113,50,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,12.2,9.1,96,1,96,1,1
+DEMO-0114,56,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,32.5,38.8,221,0,326,2,0
+DEMO-0115,52,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,48.3,51.8,1026,0,1063,0,1
+DEMO-0116,87,HER2+,Negative,Positive,Bone,HER2-targeted therapy,17.3,15.9,478,0,598,0,0
+DEMO-0117,54,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,36.4,40.5,215,0,409,0,2
+DEMO-0118,48,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,52.1,27.6,75,0,121,1,1
+DEMO-0119,67,HER2+,Negative,Positive,Liver,HER2-targeted therapy,50.0,45.4,60,1,60,1,0
+DEMO-0120,46,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,76.8,63.7,636,0,819,2,1
+DEMO-0121,70,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,58.5,87.1,282,1,282,2,0
+DEMO-0122,59,Triple-negative,Negative,Negative,Lung,Immunotherapy + chemotherapy,73.0,82.9,111,0,259,0,1
+DEMO-0123,74,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,38.2,22.5,223,0,416,1,1
+DEMO-0124,64,HER2+,Positive,Positive,Lung,HER2-targeted therapy,33.0,29.3,68,1,68,1,1
+DEMO-0125,61,HER2+,Positive,Positive,Bone,HER2-targeted therapy,49.0,70.6,1252,0,1399,0,1
+DEMO-0126,34,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,61.4,66.0,132,0,255,2,0
+DEMO-0127,64,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,49.5,13.3,123,0,286,2,1
+DEMO-0128,53,HER2+,Positive,Positive,Lung,HER2-targeted therapy,78.8,85.1,137,1,137,0,0
+DEMO-0129,65,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,36.8,16.5,126,0,357,0,1
+DEMO-0130,54,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,49.8,26.7,486,1,486,0,2
+DEMO-0131,55,HER2+,Negative,Positive,Lung,HER2-targeted therapy + chemotherapy,45.8,57.2,265,0,504,0,2
+DEMO-0132,71,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,51.7,71.2,737,0,844,0,1
+DEMO-0133,57,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,44.7,43.4,596,0,727,0,1
+DEMO-0134,59,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,42.5,30.1,89,1,89,0,0
+DEMO-0135,56,HER2+,Positive,Positive,Multiple,HER2-targeted therapy + chemotherapy,14.9,9.6,158,0,193,0,2
+DEMO-0136,87,Triple-negative,Negative,Negative,Multiple,Immunotherapy + chemotherapy,78.7,34.8,406,0,615,1,0
+DEMO-0137,39,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,37.7,30.3,25,0,258,1,2
+DEMO-0138,52,HER2+,Negative,Positive,Liver,HER2-targeted therapy + chemotherapy,28.3,10.0,325,0,610,2,3
+DEMO-0139,37,HER2+,Positive,Positive,Liver,HER2-targeted therapy + chemotherapy,44.4,34.1,1002,0,1192,1,0
+DEMO-0140,51,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,39.6,20.7,81,0,332,1,1
+DEMO-0141,63,HR+/HER2-,Positive,Negative,Multiple,Endocrine therapy,27.9,25.0,274,0,311,1,1
+DEMO-0142,60,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,39.8,47.3,317,0,566,3,0
+DEMO-0143,57,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,65.2,59.8,137,0,429,1,3
+DEMO-0144,64,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,27.2,21.2,271,0,403,1,0
+DEMO-0145,41,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,71.1,52.2,250,0,449,1,0
+DEMO-0146,33,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,69.2,47.7,47,1,47,3,1
+DEMO-0147,49,HER2+,Negative,Positive,Lung,HER2-targeted therapy + chemotherapy,73.3,55.0,51,0,83,1,1
+DEMO-0148,69,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,76.3,62.9,269,1,269,1,1
+DEMO-0149,60,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,42.6,31.6,38,1,38,2,1
+DEMO-0150,60,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,42.9,43.7,228,0,338,1,1
+DEMO-0151,43,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,12.5,10.3,46,0,231,0,0
+DEMO-0152,65,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,54.0,38.3,277,0,501,1,0
+DEMO-0153,58,Triple-negative,Negative,Negative,Multiple,Immunotherapy + chemotherapy,80.1,53.9,34,0,147,1,0
+DEMO-0154,53,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,74.0,55.2,511,1,511,0,0
+DEMO-0155,29,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,15.5,7.3,333,1,333,1,0
+DEMO-0156,74,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,13.4,17.0,101,1,101,0,1
+DEMO-0157,58,Triple-negative,Negative,Negative,Multiple,Immunotherapy + chemotherapy,64.2,90.9,352,1,352,1,1
+DEMO-0158,70,Triple-negative,Negative,Negative,Multiple,Immunotherapy + chemotherapy,63.5,73.6,894,0,1006,1,2
+DEMO-0159,46,Triple-negative,Negative,Negative,Lung,Immunotherapy + chemotherapy,81.8,83.1,204,0,275,2,0
+DEMO-0160,44,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,22.0,20.4,25,0,86,0,1
+DEMO-0161,54,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,25.5,30.7,488,1,488,1,1
+DEMO-0162,57,HER2+,Positive,Positive,Lung,HER2-targeted therapy,22.9,11.6,25,0,139,2,1
+DEMO-0163,69,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,70.1,46.8,69,0,344,0,1
+DEMO-0164,68,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,20.6,9.2,357,0,406,1,1
+DEMO-0165,58,HER2+,Negative,Positive,Liver,HER2-targeted therapy + chemotherapy,54.4,46.3,265,0,303,2,0
+DEMO-0166,51,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,55.8,42.6,567,0,834,0,0
+DEMO-0167,59,Triple-negative,Negative,Negative,Liver,Immunotherapy + chemotherapy,65.3,52.4,29,1,29,1,0
+DEMO-0168,55,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,16.5,10.8,310,0,428,1,1
+DEMO-0169,39,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,79.6,75.1,85,1,85,1,1
+DEMO-0170,55,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,59.8,70.3,411,0,477,1,1
+DEMO-0171,32,HER2+,Negative,Positive,Liver,HER2-targeted therapy + chemotherapy,38.3,24.4,167,0,444,2,1
+DEMO-0172,60,Triple-negative,Negative,Negative,Lung,Chemotherapy,17.3,18.5,189,1,189,0,0
+DEMO-0173,63,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,49.8,43.5,79,0,299,0,2
+DEMO-0174,40,HER2+,Positive,Positive,Multiple,HER2-targeted therapy,19.6,10.9,509,0,661,3,2
+DEMO-0175,51,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,59.1,78.0,909,0,1130,2,1
+DEMO-0176,69,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,27.6,30.9,848,1,848,1,3
+DEMO-0177,50,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,32.5,31.2,150,0,417,1,2
+DEMO-0178,57,HER2+,Negative,Positive,Liver,HER2-targeted therapy,52.1,36.1,600,0,652,0,0
+DEMO-0179,55,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,44.7,39.0,54,0,340,0,3
+DEMO-0180,43,HER2+,Negative,Positive,Bone,HER2-targeted therapy,61.3,58.2,1400,0,1654,1,2
+DEMO-0181,51,HER2+,Negative,Positive,Bone,HER2-targeted therapy,84.9,71.9,193,1,193,2,3
+DEMO-0182,45,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,66.5,74.6,174,0,334,2,0
+DEMO-0183,65,HER2+,Positive,Positive,Liver,HER2-targeted therapy,59.2,94.8,222,1,222,1,1
+DEMO-0184,71,HR+/HER2-,Positive,Negative,Multiple,Endocrine therapy,73.2,72.1,123,0,402,1,1
+DEMO-0185,57,HR+/HER2-,Positive,Negative,Multiple,Endocrine therapy,78.6,28.6,380,1,380,0,0
+DEMO-0186,63,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,34.7,35.3,535,0,568,1,1
+DEMO-0187,56,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,73.5,43.5,156,0,352,0,2
+DEMO-0188,56,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,17.8,15.8,1029,1,1029,0,0
+DEMO-0189,50,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,54.3,42.1,95,0,345,3,3
+DEMO-0190,53,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,68.7,62.6,885,0,1127,0,0
+DEMO-0191,57,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,35.8,27.4,424,1,424,2,0
+DEMO-0192,72,HR+/HER2-,Positive,Negative,Multiple,Endocrine therapy,57.9,86.4,80,0,343,1,0
+DEMO-0193,72,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,16.9,11.1,78,0,163,1,2
+DEMO-0194,56,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,61.5,65.2,58,0,119,1,2
+DEMO-0195,61,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,51.8,69.4,376,0,572,1,1
+DEMO-0196,67,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,21.4,21.4,25,1,25,3,2
+DEMO-0197,56,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,52.7,59.3,144,0,292,1,1
+DEMO-0198,65,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,67.3,72.4,65,0,258,0,1
+DEMO-0199,61,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,40.6,18.5,50,0,302,1,1
+DEMO-0200,54,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,58.0,26.0,42,0,335,0,1
+DEMO-0201,81,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,42.8,26.7,308,0,412,2,0
+DEMO-0202,86,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,80.3,67.6,138,0,315,1,1
+DEMO-0203,68,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,51.7,53.5,68,0,176,1,1
+DEMO-0204,53,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,13.4,4.8,56,0,168,0,0
+DEMO-0205,64,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,77.4,49.9,404,0,478,0,2
+DEMO-0206,46,HER2+,Negative,Positive,Bone,HER2-targeted therapy + chemotherapy,60.9,68.7,87,1,87,0,0
+DEMO-0207,72,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,42.8,43.0,541,0,619,0,0
+DEMO-0208,64,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,23.7,18.2,71,0,330,3,2
+DEMO-0209,53,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,53.6,60.7,394,1,394,1,0
+DEMO-0210,52,Triple-negative,Negative,Negative,Bone,Chemotherapy,18.6,13.5,266,0,547,1,2
+DEMO-0211,52,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,18.3,15.2,198,1,198,0,1
+DEMO-0212,55,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,71.1,104.1,54,1,54,1,1
+DEMO-0213,57,HR+/HER2-,Positive,Negative,Liver,CDK4/6 inhibitor + endocrine therapy,48.3,42.8,155,1,155,1,2
+DEMO-0214,55,Triple-negative,Negative,Negative,Multiple,Chemotherapy,51.3,18.8,327,0,562,1,1
+DEMO-0215,68,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,37.8,24.6,862,0,992,2,1
+DEMO-0216,58,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,45.6,38.7,489,0,625,0,1
+DEMO-0217,70,HR+/HER2-,Positive,Negative,Lung,CDK4/6 inhibitor + endocrine therapy,33.8,33.3,153,0,296,1,0
+DEMO-0218,51,Triple-negative,Negative,Negative,Multiple,Chemotherapy,70.5,47.3,155,1,155,0,0
+DEMO-0219,78,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,44.7,32.6,74,0,195,1,1
+DEMO-0220,45,HER2+,Negative,Positive,Bone,HER2-targeted therapy + chemotherapy,24.3,23.0,464,0,680,0,1
+DEMO-0221,65,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,57.4,70.8,100,0,161,2,3
+DEMO-0222,87,HR+/HER2-,Positive,Negative,Liver,Chemotherapy,22.1,21.7,91,0,183,1,1
+DEMO-0223,82,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,49.3,80.4,37,0,142,1,0
+DEMO-0224,55,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,62.5,43.1,77,0,196,1,0
+DEMO-0225,61,HR+/HER2-,Positive,Negative,Bone,Chemotherapy,55.8,28.3,313,1,313,1,0
+DEMO-0226,55,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,24.6,6.8,49,0,121,1,1
+DEMO-0227,66,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,61.1,19.4,352,0,550,0,1
+DEMO-0228,86,HER2+,Negative,Positive,Multiple,HER2-targeted therapy,22.3,18.3,64,0,145,1,0
+DEMO-0229,49,HR+/HER2-,Positive,Negative,Lung,Chemotherapy,60.6,55.1,290,0,495,1,0
+DEMO-0230,42,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,74.5,40.9,213,0,277,1,1
+DEMO-0231,50,HR+/HER2-,Positive,Negative,Bone,Endocrine therapy,52.3,43.7,170,0,239,1,0
+DEMO-0232,54,HR+/HER2-,Positive,Negative,Multiple,Endocrine therapy,52.9,39.9,532,0,829,2,1
+DEMO-0233,62,HR+/HER2-,Positive,Negative,Multiple,CDK4/6 inhibitor + endocrine therapy,15.0,21.2,853,0,1093,0,2
+DEMO-0234,58,HER2+,Negative,Positive,Bone,HER2-targeted therapy + chemotherapy,35.9,50.3,102,0,395,0,1
+DEMO-0235,59,HR+/HER2-,Positive,Negative,Lung,Endocrine therapy,24.0,12.5,254,1,254,1,2
+DEMO-0236,46,Triple-negative,Negative,Negative,Liver,Chemotherapy,41.8,37.1,41,0,332,0,0
+DEMO-0237,50,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,74.6,44.9,233,1,233,0,0
+DEMO-0238,68,Triple-negative,Negative,Negative,Multiple,Immunotherapy + chemotherapy,69.8,50.3,926,0,1164,2,1
+DEMO-0239,56,HER2+,Positive,Positive,Liver,HER2-targeted therapy,42.5,26.6,151,1,151,2,1
+DEMO-0240,63,HR+/HER2-,Positive,Negative,Liver,Endocrine therapy,59.7,44.0,25,0,60,1,2
+DEMO-0241,60,HER2+,Negative,Positive,Multiple,HER2-targeted therapy + chemotherapy,23.3,23.7,464,0,734,0,1
+DEMO-0242,62,HR+/HER2-,Positive,Negative,Bone,CDK4/6 inhibitor + endocrine therapy,17.7,12.1,1035,0,1326,1,2
+DEMO-0243,48,Triple-negative,Negative,Negative,Bone,Chemotherapy,74.3,46.6,202,0,338,0,0
+DEMO-0244,66,HER2+,Positive,Positive,Lung,HER2-targeted therapy,28.4,16.9,150,0,408,1,1
+DEMO-0245,60,Triple-negative,Negative,Negative,Lung,Chemotherapy,83.5,97.4,63,0,142,0,1
+DEMO-0246,49,HR+/HER2-,Positive,Negative,Multiple,Chemotherapy,45.7,42.7,81,0,246,1,1
+DEMO-0247,85,Triple-negative,Negative,Negative,Liver,Immunotherapy + chemotherapy,52.7,62.1,703,0,903,1,0
+DEMO-0248,57,HER2+,Negative,Positive,Bone,HER2-targeted therapy,13.6,10.5,91,0,249,0,1
+DEMO-0249,54,HER2+,Negative,Positive,Bone,HER2-targeted therapy,38.8,20.4,25,0,299,1,0
+DEMO-0250,46,Triple-negative,Negative,Negative,Bone,Immunotherapy + chemotherapy,47.3,42.3,418,1,418,1,0
