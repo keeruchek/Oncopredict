@@ -44,7 +44,7 @@ button, input { font: inherit; }
   backdrop-filter: blur(16px);
 }
 .brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 9px; color: var(--pink); font-size: 17px; font-weight: 800; letter-spacing: -.7px; text-decoration: none; }
-.brand-mark { display: grid; width: 28px; height: 28px; place-items: center; border: 1px solid rgba(255, 75, 154, .6); border-radius: 10px; background: linear-gradient(145deg, #ff4b9a, #d83680); color: var(--ink); font-size: 16px; font-weight: 900; }
+.brand-logo { display: block; width: 32px; height: 32px; border: 1px solid rgba(232, 165, 189, .3); border-radius: 8px; background: #fff; object-fit: cover; }
 .page-nav { display: flex; align-items: center; gap: 4px; padding: 5px; overflow-x: auto; border: 1px solid rgba(232, 165, 189, .23); border-radius: 999px; background: rgba(24, 17, 23, .88); scrollbar-width: none; }
 .page-nav::-webkit-scrollbar { display: none; }
 .page-nav a { flex: 0 0 auto; padding: 8px 12px; border-radius: 999px; color: var(--muted); font-size: 11px; font-weight: 650; text-decoration: none; transition: color .2s, background .2s; }
