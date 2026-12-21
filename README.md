@@ -60,7 +60,7 @@ Adding early treatment information increased the concordance index by **0.040**.
 
 The estimated improvement had a bootstrap 95% confidence interval of 0.001–0.077.
 
-(results/performance.png)
+![Risk groups and calibration](results/performance.png)
 
 These findings suggest that early treatment-course information may provide additional prognostic value beyond baseline clinical history.
 
