@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OncoPredict: interactive exploratory analytics for oncology datasets and progression-free survival research.">
+  <title>OncoPredict | Clinical Data Explorer</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="OncoPredict home"><span class="brand-mark">O</span><span>OncoPredict</span></a>
+    <nav><a href="#workspace">Data workspace</a><a href="#methodology">Methodology</a><a href="https://github.com/keeruchek/Oncopredict" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> CLINICAL DATA EXPLORATION · RESEARCH PROTOTYPE</div>
+      <h1>Explore the signals<br><em>behind cancer outcomes.</em></h1>
+      <p class="hero-copy">Upload a clinical dataset or explore the sample cohort. OncoPredict identifies available variables and builds analyses around the data you provide.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#workspace">Open data workspace <span>↓</span></a><a class="text-link" href="#methodology">How it works</a></div>
+      <div class="hero-note"><span class="dot"></span> Files are processed locally in your browser. Your uploaded data is not sent to a server.</div>
+    </section>
+
+    <section class="workspace section" id="workspace">
+      <div class="section-heading"><div><div class="eyebrow">01 / DATA INPUT</div><h2>Start with your data</h2><p>Use a CSV file with the clinical variables you have. The platform adapts its available analyses to recognized columns.</p></div><div class="privacy-pill">⌑ &nbsp; Local browser processing</div></div>
+      <div class="input-grid">
+        <label class="upload-card" for="fileInput" id="dropZone">
+          <input id="fileInput" type="file" accept=".csv,text/csv">
+          <span class="upload-icon">↑</span><strong>Upload a CSV file</strong><span class="muted">Drag and drop or browse your files</span><span class="file-types">CSV · Maximum recommended size 25 MB</span>
+        </label>
+        <div class="demo-card"><div class="demo-tag">SAMPLE DATASET</div><h3>Explore the demo cohort</h3><p>Load an illustrative metastatic breast cancer cohort to explore the dashboard and available analyses.</p><div class="demo-meta"><span>250 synthetic records</span><span>•</span><span>Not real patient data</span></div><button class="button button-secondary" id="loadDemo">Explore sample data <span>→</span></button></div>
+      </div>
+      <div class="upload-error" id="uploadError" role="alert" hidden></div>
+      <div class="data-summary" id="dataSummary" hidden>
+        <div class="summary-head"><div><div class="eyebrow">DATASET LOADED</div><h3 id="datasetName">Dataset</h3><p id="datasetDescription"></p></div><button class="button button-quiet" id="clearData">Clear dataset ×</button></div>
+        <div class="metric-grid" id="datasetMetrics"></div>
+        <div class="mapping-panel"><div><h4>Detected clinical variables</h4><p>Recognized columns are mapped to standard clinical concepts. Unrecognized columns remain available in the raw dataset.</p></div><div class="mapping-list" id="mappingList"></div></div>
+        <div class="quality-line" id="qualityLine"></div>
+      </div>
+    </section>
+
+    <section class="insights section" id="insights" hidden>
+      <div class="section-heading"><div><div class="eyebrow">02 / EXPLORATORY ANALYSIS</div><h2>Insights from your cohort</h2><p id="insightIntro">Analyses are generated from the columns detected in your dataset.</p></div><span class="live-label"><span class="pulse"></span> DATA-DRIVEN</span></div>
+      <div class="insight-grid" id="insightGrid"></div>
+      <div class="analysis-block" id="survivalBlock" hidden><div class="block-heading"><div><div class="eyebrow">SURVIVAL ANALYSIS</div><h3>Progression-free survival</h3><p>Kaplan–Meier estimate using the supplied time-to-event and event-indicator columns.</p></div><span class="method-chip">Kaplan–Meier</span></div><div class="chart-wrap"><canvas id="kmChart" width="1000" height="390" aria-label="Kaplan Meier survival curve"></canvas></div><div class="chart-foot" id="survivalFoot"></div></div>
+      <div class="analysis-block" id="subgroupBlock" hidden><div class="block-heading"><div><div class="eyebrow">COHORT COMPOSITION</div><h3 id="subgroupTitle">Patient distribution</h3><p id="subgroupDescription"></p></div></div><div id="subgroupChart" class="bar-chart"></div></div>
+      <div class="analysis-block"><div class="block-heading"><div><div class="eyebrow">DATA QUALITY</div><h3>What the dataset contains</h3><p>Missingness and variable coverage across the uploaded records.</p></div></div><div id="missingness" class="missingness-grid"></div></div>
+      <div class="notice" id="analysisNotice"></div>
+    </section>
+
+    <section class="method section" id="methodology">
+      <div class="eyebrow">03 / ANALYTICAL FRAMEWORK</div><h2>Flexible by design.<br><em>Careful by default.</em></h2>
+      <div class="method-grid"><article><span>01</span><h3>Detect</h3><p>Recognize common clinical concepts across different column names, formats and data types.</p></article><article><span>02</span><h3>Validate</h3><p>Check missing values, invalid ranges and whether the available fields support each analysis.</p></article><article><span>03</span><h3>Analyze</h3><p>Generate cohort summaries, distributions and survival estimates only when the required data is present.</p></article><article><span>04</span><h3>Interpret</h3><p>Explain which variables were used, what is missing and where conclusions should be limited.</p></article></div>
+      <div class="research-callout"><div><div class="eyebrow">RESEARCH EXTENSION</div><h3>99-day early treatment analysis</h3><p>The repository also includes a dedicated MSK-CHORD survival modeling pipeline comparing baseline features with information available during the first 99 days. This trained research workflow is separate from exploratory analysis of arbitrary uploads.</p></div><a href="https://github.com/keeruchek/Oncopredict" target="_blank" rel="noreferrer">View research code ↗</a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">O</span><span>OncoPredict</span></a><p>Independent clinical machine learning research · Not for clinical use</p><span>© OncoPredict</span></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
